@@ -7,7 +7,7 @@ import java.util.*;
 
 public class BusDAO {
 
-    // List all buses from the table
+    
     public List<Bus> listAllBuses() throws SQLException {
         List<Bus> list = new ArrayList<>();
         String sql = "SELECT * FROM buses";
@@ -33,3 +33,4 @@ public class BusDAO {
         return list;
     }
 }
+
